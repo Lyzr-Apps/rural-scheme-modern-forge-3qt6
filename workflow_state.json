@@ -1,0 +1,17 @@
+{
+  "agents": {
+    "scheme_discovery_agent": {
+      "agent_id": "69a29016e72641e0c6070b75",
+      "name": "Scheme Discovery Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.3,
+      "top_p": 1,
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    }
+  },
+  "knowledge_bases": {},
+  "schedules": {}
+}

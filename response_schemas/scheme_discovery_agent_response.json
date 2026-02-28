@@ -1,0 +1,68 @@
+{
+  "agent_name": "Scheme Discovery Agent",
+  "agent_id": "69a29016e72641e0c6070b75",
+  "description": "Interprets user profile filters (age, gender, income, occupation, caste, location, category, disability), searches for matching Indian government schemes, and returns detailed information including scheme name, description, financial benefits, required documents, application timeline, and contact details. Also handles follow-up Q&A about specific schemes.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "schemes": [
+      {
+        "scheme_name": "string",
+        "scheme_summary": "string",
+        "category": "string",
+        "eligibility_match": "string",
+        "ministry_department": "string",
+        "description": "string",
+        "financial_benefits": [
+          "string"
+        ],
+        "required_documents": [
+          "string"
+        ],
+        "application_timeline": [
+          "string"
+        ],
+        "contact_info": {
+          "helpline": "string",
+          "website": "string",
+          "office": "string"
+        },
+        "how_to_apply": [
+          "string"
+        ]
+      }
+    ],
+    "message": "string"
+  },
+  "example_response": {
+    "schemes": [
+      {
+        "scheme_name": "sample string",
+        "scheme_summary": "sample string",
+        "category": "sample string",
+        "eligibility_match": "sample string",
+        "ministry_department": "sample string",
+        "description": "sample string",
+        "financial_benefits": [
+          "sample string"
+        ],
+        "required_documents": [
+          "sample string"
+        ],
+        "application_timeline": [
+          "sample string"
+        ],
+        "contact_info": {
+          "helpline": "sample string",
+          "website": "sample string",
+          "office": "sample string"
+        },
+        "how_to_apply": [
+          "sample string"
+        ]
+      }
+    ],
+    "message": "sample string"
+  }
+}
